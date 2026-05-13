@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interior Design</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="overlay">
+      <h1>Modern Interior Design</h1>
+      <p>Create Your Dream Home</p>
+    </div>
+  </header>
+
+  <section class="gallery-section">
+    <h2>Interior Gallery</h2>
+
+    <div class="gallery">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop">
+        <button onclick="showDetail('Luxury Living Room with modern sofa and lighting.')">
+          View Details
+        </button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop">
+        <button onclick="showDetail('Modern modular kitchen with premium design.')">
+          View Details
+        </button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop">
+        <button onclick="showDetail('Beautiful office interior with smart furniture.')">
+          View Details
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="form-section">
+    <h2>Interior Design Application</h2>
+
+    <form id="designForm">
+
+      <input type="text" placeholder="Enter Name" required>
+
+      <input type="email" placeholder="Enter Email" required>
+
+      <select>
+        <option>Living Room</option>
+        <option>Kitchen</option>
+        <option>Bedroom</option>
+        <option>Office</option>
+      </select>
+
+      <textarea placeholder="Project Details"></textarea>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </section>
+
+  <!-- Popup -->
+
+  <div id="popup">
+    <div class="popup-content">
+      <span onclick="closePopup()">X</span>
+      <p id="popupText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
